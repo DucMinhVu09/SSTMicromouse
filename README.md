@@ -24,4 +24,3 @@ Trạng thái: chưa chạy thử trên phần cứng.
 - PCB: [UKMARSBOT](https://github.com/ukmars/ukmarsbot), © 2019 UK Micromouse and Robotics Society, MIT
 - Firmware: [mazerunner-core](https://github.com/ukmars/mazerunner-core), © 2022 Peter Harrison, MIT
 - Mẫu CAD linh kiện: [LICENSES.md](LICENSES.md)
-- File lắp ráp STEP được ghép với sự hỗ trợ của AI (Claude)
