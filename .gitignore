@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.elf
+*.hex
+*.o
+*.log
+.pio/
+.DS_Store
+cad/mesh.json
